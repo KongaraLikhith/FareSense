@@ -1,0 +1,13 @@
+# -------------------------
+# Python cache in DAGs
+# -------------------------
+dags/__pycache__/
+*.pyc
+
+# -------------------------
+# Empty folders / runtime folders
+# -------------------------
+logs/
+plugins/
+configs/
+scripts/
